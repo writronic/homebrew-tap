@@ -1,6 +1,6 @@
 cask "wherever" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.1.0"
+  sha256 "6150c7e7f0d3f01b03717c3f33c49e386b2e9346f22e74353cf35dbe9d2b9c4e"
 
   url "https://github.com/writronic/Wherever/releases/download/v#{version}/Wherever.dmg"
   name "Wherever"
