@@ -1,6 +1,6 @@
 cask "macursor" do
-  version "2.8.5"
-  sha256 "e6f61ccf0fa2bdca98e25fd91353c9d50a7b3e6ac65e2e9960c42a5af20e6129"
+  version "3.0.0"
+  sha256 "d716143e9c12ac2e17cb6b99196dc902b3a0ee7c29f3d14a358f645dcb6754b4"
 
   url "https://github.com/writronic/MaCursor/releases/download/v#{version}/MaCursor.dmg"
   name "MaCursor"
