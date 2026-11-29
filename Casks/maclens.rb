@@ -1,6 +1,6 @@
 cask "maclens" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "0.1.0"
+  sha256 "d644049f938f3dbc83205df14baf80a8b31d16b43dda51b8ab81c18c2967a194"
 
   url "https://github.com/writronic/MacLens/releases/download/v#{version}/MacLens.dmg"
   name "MacLens"
