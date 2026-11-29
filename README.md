@@ -16,6 +16,12 @@ Install Wherever with one command:
 brew install --cask writronic/tap/wherever
 ```
 
+Install MacLens with one command:
+
+```bash
+brew install --cask writronic/tap/maclens
+```
+
 Or tap the repository first, then use the short name:
 
 ```bash
